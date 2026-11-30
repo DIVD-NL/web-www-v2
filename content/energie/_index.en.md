@@ -20,6 +20,7 @@ sections:
     right:
       - type: text-column
         content: Het Europese elektriciteitsnetwerk is nu een 'smart grid', waarin consumenten zowel energie gebruiken als produceren. Slimme online verbonden apparaten stemmen vraag en aanbod beter op elkaar af, wat verduurzaming en innovatie stimuleert.  Tegelijkertijd maakt dit ons energiesysteem kwetsbaar voor digitale aanvallen. Hoewel losse apparaten weinig impact hebben, kan grootschalige manipulatie door cybercriminelen leiden tot ernstige stroomstoringen en zelfs een (inter)nationale black-out.
+        cta: null
     background:
       color: light-black
   - type: slider-section
@@ -33,7 +34,7 @@ sections:
         description: We doen en publiceren onderzoek om hiermee autoriteiten en partners te ondersteunen bij handhaving en verbeteringen.
         image: onderzoek.png
       - title: Educatie
-        description: We leiden nieuwe experts op met [DIVD.Academy](DIVD.Academy) door lesmateriaal, trainingen en workshops te ontwikkelen.
+        description: We leiden nieuwe experts op met [DIVD.Academy](https://DIVD.Academy) door lesmateriaal, trainingen en workshops te ontwikkelen.
         image: educatie.png
       - title: Samenwerken
         description: We werken samen met netbeheerders, overheden, leveranciers, fabrikanten.
@@ -59,7 +60,7 @@ sections:
         image: DIVD x Cybersquad 2024.jpg
         description: Hackers van achteren gefotografeerd
         rounded: true
-    background: false
+    background: null
   - type: highlighted-cases-section
     title: Eerdere onderzoeken van DIVD binnen de energiesector
     highlights:
@@ -70,23 +71,19 @@ sections:
     title: Huidige partners
     partners:
       - name: Bureau Veritas
-        description: |-
-          Bureau Veritas biedt wereldwijd expertise op het gebied van inspecties, certificering en cybersecurity. Ze helpen organisaties risico’s te beheersen en hun digitale weerbaarheid te vergroten.
+        description: Bureau Veritas biedt wereldwijd expertise op het gebied van inspecties, certificering en cybersecurity. Ze helpen organisaties risico’s te beheersen en hun digitale weerbaarheid te vergroten.
         url: https://cybersecurity.bureauveritas.com/
         logo: /images/partners/DIVD%20partner%20bureau-veritas-gray.svg
       - name: Elaad
-        description: |-
-          ElaadNL is het kennis- en innovatiecentrum op het gebied van slimme laadinfrastructuur. Het stimuleert onderzoek en samenwerking rondom elektrisch rijden en het slim laden van voertuigen binnen een duurzaam energiesysteem.
+        description: ElaadNL is het kennis- en innovatiecentrum op het gebied van slimme laadinfrastructuur. Het stimuleert onderzoek en samenwerking rondom elektrisch rijden en het slim laden van voertuigen binnen een duurzaam energiesysteem.
         url: https://elaad.nl/
         logo: /images/partners/DIVD%20partner%20ElaadNL.svg
       - name: European Network for Cyber Security
-        description: |-
-          ENCS versterkt de digitale weerbaarheid van Europese energie- en nutsbedrijven. Ze bieden expertise, testen en kennisdeling om de cyberveiligheid van kritieke infrastructuren te verbeteren.
+        description: ENCS versterkt de digitale weerbaarheid van Europese energie- en nutsbedrijven. Ze bieden expertise, testen en kennisdeling om de cyberveiligheid van kritieke infrastructuren te verbeteren.
         url: https://encs.eu/
         logo: /images/partners/DIVD%20partner%20ENCS-logo-dark.svg
       - name: Internet Cleanup Foundation
-        description: |-
-          De Internet Cleanup Foundation spoort verouderde en onveilige systemen op het internet op en helpt eigenaren om deze op te schonen. Zo dragen ze bij aan een veiliger internet voor iedereen.
+        description: De Internet Cleanup Foundation spoort verouderde en onveilige systemen op het internet op en helpt eigenaren om deze op te schonen. Zo dragen ze bij aan een veiliger internet voor iedereen.
         url: https://internetcleanup.foundation/
         logo: /images/partners/DIVD%20partner%20Internet%20cleanup%20foundation.svg
       - name: SIDN Fonds
@@ -100,8 +97,7 @@ sections:
         url: https://www.sidnfonds.nl
         logo: /images/partners/sidn-fund-360x200.jpg
       - name: The Green Village
-        description: |-
-          The Green Village is een open testlocatie op de TU Delft Campus waar onderzoekers, bedrijven en overheden samen in de praktijk werken aan duurzame innovaties in de gebouwde omgeving.
+        description: The Green Village is een open testlocatie op de TU Delft Campus waar onderzoekers, bedrijven en overheden samen in de praktijk werken aan duurzame innovaties in de gebouwde omgeving.
         url: https://www.thegreenvillage.org/
         logo: /images/partners/DIVD%20partner%20the%20green%20village.svg
       - name: Topsector Energie
@@ -145,4 +141,3 @@ sections:
       - /newsroom/articles/divd-responsibly-discloses-six-new-zero-day-vulnerabilities-to-vendor
 type: landing-page
 ---
-
