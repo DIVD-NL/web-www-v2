@@ -13,7 +13,6 @@ const sharedColumnProperties = {
 
 export const TwoColumnsSection = {
   label: 'Two Columns Section',
-  required: false,
   name: 'two-columns-section',
   widget: 'object',
   fields: [

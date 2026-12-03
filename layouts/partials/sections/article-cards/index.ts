@@ -1,7 +1,6 @@
 export const ArticleCardsSection = {
   name: 'article-cards-section',
   label: 'Article Cards Section',
-  required: false,
   widget: 'object',
   fields: [
     {

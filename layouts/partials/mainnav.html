@@ -39,18 +39,13 @@
         </a>
       </section>
       <section class="language disabled">
-        {{ $currentLang := $.Site.Language }}
-        {{ range .Site.Languages }}
-          {{ if eq . $.Site.Language }}
-            <span>{{ .LanguageName }}</span>
+        {{ range .AllTranslations }}
+          {{ if eq .Language $.Language }}
+            <span>{{ .Language.Label }}</span>
           {{ else }}
-            {{ range $.Translations }}
-              {{ if ne  . $currentLang }}
-                <a title="{{ .Language.LanguageName }}" href="{{ .Permalink }}">
-                  {{ .Language.LanguageName }}
-                </a>
-              {{ end}}
-            {{ end }}
+            <a title="{{ .Language.Label }}" href="{{ .Permalink }}">
+              {{ .Language.Label }}
+            </a>
           {{ end }}
         {{ end }}
       </section>
@@ -136,18 +131,13 @@
       </section>
       <section class="toggle">
         <div class="language disabled">
-          {{ $currentLang := $.Site.Language }}
-          {{ range .Site.Languages }}
-            {{ if eq . $.Site.Language }}
-              <span>{{ .LanguageName }}</span>
+          {{ range .AllTranslations }}
+            {{ if eq .Language $.Language }}
+              <span>{{ .Language.Label }}</span>
             {{ else }}
-              {{ range $.Translations }}
-                {{ if ne  . $currentLang }}
-                  <a title="{{ .Language.LanguageName }}" href="{{ .Permalink }}">
-                    {{ .Language.LanguageName }}
-                  </a>
-                {{ end}}
-              {{ end }}
+              <a title="{{ .Language.Label }}" href="{{ .Permalink }}">
+                {{ .Language.Label }}
+              </a>
             {{ end }}
           {{ end }}
         </div>

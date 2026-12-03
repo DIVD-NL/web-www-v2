@@ -2,10 +2,8 @@ import { Button } from '../../components/button';
 
 export const Faq = {
   label: 'FAQ',
-  required: false,
   name: 'faq',
   widget: 'object',
-  collapsed: true,
   fields: [
     {
       label: 'Enable FAQ', // < hier
