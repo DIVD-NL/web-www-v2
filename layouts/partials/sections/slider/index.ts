@@ -1,6 +1,5 @@
 export const SliderSection = {
   label: 'Slider Section',
-  required: false,
   name: 'slider-section',
   widget: 'object',
   fields: [

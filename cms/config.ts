@@ -8,7 +8,6 @@ export default {
     branch: import.meta.env.VITE_CMS_BRANCH,
   },
   load_config_file: false,
-  local_backend: true,
   // Content files are named `*.en.md`, so the locale suffix must be known to get clean slugs.
   i18n: {
     structure: 'multiple_files',
@@ -18,5 +17,13 @@ export default {
   media_folder: '/assets/images',
   public_folder: '/images',
   site_url: 'https://divd.nl',
+  asset_collections: [
+    {
+      label: 'Documents',
+      name: 'documents',
+      media_folder: '/assets/documents',
+      public_folder: '/documents',
+    },
+  ],
   collections,
 };

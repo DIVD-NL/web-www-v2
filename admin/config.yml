@@ -153,8 +153,6 @@ collections:
       - label: "Fixed FAQ"
         name: "fixedfaq"
         file: "content/faq/_index.en.md"
-        slug: "_index"
-        create: false
         fields:
           - label: "Title"
             name: "title"
@@ -893,7 +891,7 @@ collections:
       - label: "type"
         name: "type"
         widget: "hidden"
-        value: "partners"
+        default: "partners"
       - label: "title"
         name: "title"
         widget: "string"
@@ -971,7 +969,7 @@ collections:
       - label: "type"
         name: "type"
         widget: "hidden"
-        value: "volunteers"
+        default: "volunteers"
       - label: "title"
         name: "title"
         widget: "string"
@@ -1091,7 +1089,7 @@ collections:
           label: "type",
           name: "type",
           widget: "hidden",
-          value: "codeofconduct",
+          default: "codeofconduct",
         }
       - { label: "Title", name: "title", widget: "string", i18n: true }
       - { label: "Body", name: "body", widget: "markdown", i18n: true }
@@ -1105,7 +1103,7 @@ collections:
     create: false
     i18n: true
     fields:
-      - { label: "type", name: "type", widget: "hidden", value: "codeofethics" }
+      - { label: "type", name: "type", widget: "hidden", default: "codeofethics" }
       - { label: "Title", name: "title", widget: "string", i18n: true }
       - { label: "Body", name: "body", widget: "markdown", i18n: true }
 
@@ -1263,7 +1261,7 @@ collections:
             name: "title"
             widget: "string"
             i18n: true
-          - { label: "type", name: "type", widget: "hidden", value: "team" }
+          - { label: "type", name: "type", widget: "hidden", default: "team" }
           - label: "Description"
             name: "description"
             widget: markdown
@@ -1679,7 +1677,6 @@ collections:
         fields:
           - label: "Title"
             name: "title"
-            hidden: true
             widget: "hidden"
             default: "Footer"
           - label: "Description"

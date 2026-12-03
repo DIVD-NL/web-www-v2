@@ -2,7 +2,6 @@ import { Button } from '../../components/button';
 
 export const HeroSection = {
   label: 'Hero Section',
-  required: false,
   name: 'hero-section',
   widget: 'object',
   fields: [

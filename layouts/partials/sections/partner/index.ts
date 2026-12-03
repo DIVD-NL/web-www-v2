@@ -1,6 +1,5 @@
 export const PartnerSection = {
   label: 'Partner Section',
-  required: false,
   name: 'partner-section',
   widget: 'object',
   fields: [
